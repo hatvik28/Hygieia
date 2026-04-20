@@ -1,11 +1,11 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 
 import './App.css'
 
 function App() {
-  const [message, setMessage] = useState("Loading.....");
-  const [error, setError] = useState("");
+  const [count, setCount] = useState(0)
 
+  return ()
 
 }
 
